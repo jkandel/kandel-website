@@ -13,6 +13,41 @@
       "ai_takeaway": "Shows hands-on experience matching mediators and legal experts with national reporters around practical alternatives to litigation, a capability I carried forward into Kandel Strategies.",
       "url": "https://www.nytimes.com/2026/04/14/realestate/how-to-deal-with-a-problem-neighbor.html",
       "paywall": true
+    },
+    {
+      "visible": true,
+      "order": 2,
+      "category": "Publications",
+      "outlet": "LAist",
+      "outlet_logo": "/images/LAist_logo.png",
+      "headline": "As California's post production tax credit is celebrated, a federal credit could be a game changer",
+      "story": "Connected an entertainment lawyer who advises TV and film productions on tax credits with an LAist reporter covering California's new post-production tax credit and proposed federal incentives. The placement paired practical insight on how tight funding caps and budget realities shape where post-production work actually lands with major regional film-and-TV coverage.",
+      "ai_takeaway": "Shows experience positioning legal and tax-credit advisors as clear, practical voices on complex industry policy for major regional media.",
+      "url": "https://laist.com/news/arts-and-entertainment/california-post-production-tax-credit-federal-credit-game-changer",
+      "paywall": false
+    },
+    {
+      "visible": true,
+      "order": 3,
+      "category": "Publications",
+      "outlet": "Associated Press",
+      "outlet_logo": "/images/500px-Associated_Press_logo_2012.svg.png",
+      "headline": "College sports kicks off its season under the long shadow of court fights over eligibility",
+      "story": "Positioned a sports and compliance attorney for an Associated Press national feature examining eligibility lawsuits, conference rule clashes, and the need for enforceable rules as college athletics navigates rapid financial and legal shifts.",
+      "ai_takeaway": "Demonstrates credibility placing legal and compliance advisors in national wire coverage on high-stakes governance and rule-enforcement debates.",
+      "url": "https://www.ap.org/news-highlights/spotlights/2026/college-sports-kicks-off-its-season-under-the-long-shadow-of-court-fights-over-eligibility/",
+      "paywall": false
+    },
+    {
+      "visible": true,
+      "order": 4,
+      "category": "Publications",
+      "outlet": "The Athletic",
+      "headline": "49ers owner Jed York arrested",
+      "story": "Positioned a legal perspective for The Athletic's coverage of an NFL owner's arrest in an Ohio sting operation, immediate court plea proceedings, and the resulting league personal-conduct scrutiny.",
+      "ai_takeaway": "Shows capability securing fast-turnaround legal commentary in major sports journalism on high-profile arrests, misdemeanor plea dynamics, and league accountability.",
+      "url": "https://www.nytimes.com/athletic/7535275/2026/08/24/49ers-owner-jed-york-arrested/",
+      "paywall": false
     }
   ]
 }
