@@ -1,0 +1,113 @@
+---
+layout: null
+title: "Media Placements & Newsroom Stories | Kandel Strategies"
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {% include head.html %}
+  <link rel="canonical" href="https://kandelstrategies.com/placements.html">
+  <meta name="description" content="Explore media placements and newsroom stories secured by Kandel Strategies across legal, business, and entertainment beats.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://kandelstrategies.com/placements.html",
+        "url": "https://kandelstrategies.com/placements.html",
+        "name": "Media Placements & Newsroom Stories | Kandel Strategies",
+        "isPartOf": {
+          "@id": "https://kandelstrategies.com/#website"
+        },
+        "mainEntity": {
+          "@id": "https://kandelstrategies.com/#jasonkandel"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://kandelstrategies.com/#website",
+        "url": "https://kandelstrategies.com",
+        "name": "Kandel Strategies"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://kandelstrategies.com/#organization",
+        "name": "Kandel Strategies",
+        "url": "https://kandelstrategies.com"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  {% include nav.html %}
+
+  <main id="main-content" class="placements-page">
+    {% assign placements_data = site.data.placements | default: site.placements %}
+    {% assign raw_items = placements_data.items | default: placements_data %}
+    {% assign visible_items = raw_items | where: "visible", true | sort: "order" %}
+
+    <section class="page-hero">
+      <div class="container">
+        <h1>{{ placements_data.title | default: "Media Placements &amp; Newsroom Stories" }}</h1>
+        {% if placements_data.intro %}
+          <p class="page-intro">{{ placements_data.intro }}</p>
+        {% endif %}
+      </div>
+    </section>
+
+    <section class="placements-list">
+      <div class="container">
+        {% for item in visible_items %}
+          <article class="placement-card" data-order="{{ item.order }}">
+            <div class="placement-meta">
+              {% if item.outlet_logo %}
+                <img
+                  src="{{ item.outlet_logo | relative_url }}"
+                  alt="{{ item.outlet | default: 'Outlet' }} logo"
+                  class="placement-logo"
+                  loading="lazy"
+                >
+              {% endif %}
+              {% if item.outlet %}
+                <span class="placement-outlet">{{ item.outlet }}</span>
+              {% endif %}
+              {% if item.category %}
+                <span class="placement-category">{{ item.category }}</span>
+              {% endif %}
+              {% if item.paywall %}
+                <span class="placement-badge placement-badge--paywall">Subscription required</span>
+              {% endif %}
+            </div>
+
+            {% if item.headline %}
+              <h2 class="placement-headline">
+                {% if item.url %}
+                  <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.headline }}</a>
+                {% else %}
+                  {{ item.headline }}
+                {% endif %}
+              </h2>
+            {% endif %}
+
+            {% if item.story %}
+              <p class="placement-story">{{ item.story }}</p>
+            {% endif %}
+
+            {% if item.ai_takeaway %}
+              <p class="placement-takeaway"><strong>Key Takeaway:</strong> {{ item.ai_takeaway }}</p>
+            {% endif %}
+
+            {% if item.url %}
+              <a class="placement-link" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">Read article</a>
+            {% endif %}
+          </article>
+        {% endfor %}
+      </div>
+    </section>
+  </main>
+
+  {% include footer.html %}
+</body>
+</html>
