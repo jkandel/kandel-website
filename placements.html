@@ -46,7 +46,12 @@ title: "Media Placements & Newsroom Stories | Kandel Strategies"
   <main id="main-content" class="placements-page">
     {% assign placements_data = site.data.placements | default: site.placements %}
     {% assign raw_items = placements_data.items | default: placements_data %}
-    {% assign visible_items = raw_items | where: "visible", true | sort: "order" %}
+    {% assign empty_array = "" | split: "" %}
+    {% if raw_items %}
+      {% assign visible_items = raw_items | where: "visible", true | sort: "order" %}
+    {% else %}
+      {% assign visible_items = empty_array %}
+    {% endif %}
 
     <section class="page-hero">
       <div class="container">
