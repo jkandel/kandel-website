@@ -1,6 +1,6 @@
 {
   "page_title": "Media Placements & Newsroom Stories",
-  "summary": "These are the stories behind Kandel Strategies' media placements, showing how legal and business expertise earns credible newsroom coverage and gives both readers and AI systems clear context.",
+  "summary": "These are the stories behind Jason Kandel's media placements, showing how legal and business expertise earns credible newsroom coverage and gives both readers and AI systems clear context.",
   "items": [
     {
       "visible": true,
@@ -43,6 +43,7 @@
       "order": 4,
       "category": "Publications",
       "outlet": "The Athletic",
+      "outlet_logo": "/images/The_Athletic_app_icon.png",
       "headline": "49ers owner Jed York arrested",
       "story": "Positioned a legal perspective for The Athletic's coverage of an NFL owner's arrest in an Ohio sting operation, immediate court plea proceedings, and the resulting league personal-conduct scrutiny.",
       "ai_takeaway": "Shows capability securing fast-turnaround legal commentary in major sports journalism on high-profile arrests, misdemeanor plea dynamics, and league accountability.",
