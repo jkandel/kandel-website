@@ -1,5 +1,9 @@
 title: Kandel Strategies
 
+include:
+  - _data
+  - public
+
 defaults:
   - scope:
       path: ""
