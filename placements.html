@@ -69,15 +69,9 @@ title: "Media Placements & Newsroom Stories | Kandel Strategies"
           <article class="placement-card" data-order="{{ item.order }}">
             <div class="placement-meta">
               {% if item.outlet_logo and item.outlet_logo != "" %}
-                {% assign logo_src = item.outlet_logo %}
-                {% unless logo_src contains "/public/" %}
-                  {% if logo_src contains "/images/" %}
-                    {% assign public_logo_src = "/public" | append: logo_src %}
-                  {% endif %}
-                {% endunless %}
+                {% assign clean_logo = item.outlet_logo | remove_first: "/public" %}
                 <img
-                  src="{{ logo_src | relative_url }}"
-                  {% if public_logo_src %}data-fallback-src="{{ public_logo_src | relative_url }}"{% endif %}
+                  src="{{ clean_logo | relative_url }}"
                   alt="{{ item.outlet | default: 'Outlet' }} logo"
                   class="placement-logo"
                   loading="lazy"
