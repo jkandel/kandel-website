@@ -95,10 +95,10 @@ content:
         default: false
       - name: image
         label: Featured Image
-        type: image        
+        type: image
       - name: image_credit
         label: Photo Credit
-        type: string        
+        type: string
       - name: body
         label: Main Text
         type: rich-text
@@ -136,7 +136,7 @@ content:
   - name: placements
     label: Placements
     type: file
-    path: content/placements.json
+    path: _data/placements.json
     fields:
       - name: page_title
         label: Page Title
