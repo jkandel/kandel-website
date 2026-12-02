@@ -55,9 +55,10 @@ title: "Media Placements & Newsroom Stories | Kandel Strategies"
 
     <section class="page-hero">
       <div class="container">
-        <h1>{{ placements_data.title | default: "Media Placements &amp; Newsroom Stories" }}</h1>
-        {% if placements_data.intro %}
-          <p class="page-intro">{{ placements_data.intro }}</p>
+        <h1>{{ placements_data.page_title | default: placements_data.title | default: "Media Placements &amp; Newsroom Stories" }}</h1>
+        {% assign page_summary = placements_data.summary | default: placements_data.intro %}
+        {% if page_summary and page_summary != "" %}
+          <p class="page-intro">{{ page_summary }}</p>
         {% endif %}
       </div>
     </section>
@@ -67,9 +68,16 @@ title: "Media Placements & Newsroom Stories | Kandel Strategies"
         {% for item in visible_items %}
           <article class="placement-card" data-order="{{ item.order }}">
             <div class="placement-meta">
-              {% if item.outlet_logo %}
+              {% if item.outlet_logo and item.outlet_logo != "" %}
+                {% assign logo_src = item.outlet_logo %}
+                {% unless logo_src contains "/public/" %}
+                  {% if logo_src contains "/images/" %}
+                    {% assign public_logo_src = "/public" | append: logo_src %}
+                  {% endif %}
+                {% endunless %}
                 <img
-                  src="{{ item.outlet_logo | relative_url }}"
+                  src="{{ logo_src | relative_url }}"
+                  {% if public_logo_src %}data-fallback-src="{{ public_logo_src | relative_url }}"{% endif %}
                   alt="{{ item.outlet | default: 'Outlet' }} logo"
                   class="placement-logo"
                   loading="lazy"
