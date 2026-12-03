@@ -4,7 +4,7 @@
   "items": [
     {
       "visible": true,
-      "order": 1,
+      "order": 3,
       "category": "Publications",
       "outlet": "The New York Times",
       "outlet_logo": "/images/new-york-times-logo-png_seeklogo-390509.png",
@@ -28,7 +28,7 @@
     },
     {
       "visible": true,
-      "order": 3,
+      "order": 1,
       "category": "Publications",
       "outlet": "Associated Press",
       "outlet_logo": "/images/500px-Associated_Press_logo_2012.svg.png",
