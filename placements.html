@@ -39,6 +39,162 @@ title: "Media Placements & Newsroom Stories | Kandel Strategies"
     ]
   }
   </script>
+  <style>
+    .placements-page .page-hero {
+      padding: 3.5rem 0 1.5rem;
+      border-bottom: none;
+    }
+
+    .placements-page .page-hero h1 {
+      font-family: 'Newsreader', serif;
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 600;
+      line-height: 1.2;
+      margin: 0 0 1rem;
+      color: var(--text-main);
+    }
+
+    .placements-page .page-intro {
+      font-size: 1.15rem;
+      line-height: 1.7;
+      max-width: 800px;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    .placements-page .placements-list {
+      padding-top: 1.5rem;
+      border-bottom: none;
+    }
+
+    .placements-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .placement-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .placement-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .placement-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .placement-logo-box {
+      box-sizing: border-box;
+      width: 80px;
+      height: 80px;
+      padding: 8px;
+      background-color: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .placement-logo {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .placement-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      min-width: 0;
+    }
+
+    .placement-outlet {
+      font-family: 'Newsreader', serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--text-main);
+    }
+
+    .placement-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .placement-category,
+    .placement-badge {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      background-color: var(--bg);
+    }
+
+    .placement-headline {
+      font-family: 'Newsreader', serif;
+      font-size: 1.4rem;
+      font-weight: 600;
+      line-height: 1.35;
+      margin: 0;
+      color: var(--text-main);
+    }
+
+    .placement-headline a {
+      color: var(--text-main);
+      text-decoration: none;
+    }
+
+    .placement-headline a:hover {
+      color: var(--accent-text);
+      text-decoration: underline;
+    }
+
+    .placement-story,
+    .placement-takeaway {
+      font-size: 0.98rem;
+      line-height: 1.65;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    .placement-link {
+      margin-top: auto;
+      font-weight: 600;
+      font-size: 0.95rem;
+      display: inline-block;
+    }
+
+    @media (max-width: 600px) {
+      .placement-card {
+        padding: 1.5rem;
+      }
+
+      .placements-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 <body>
   {% include nav.html %}
@@ -65,52 +221,61 @@ title: "Media Placements & Newsroom Stories | Kandel Strategies"
 
     <section class="placements-list">
       <div class="container">
-        {% for item in visible_items %}
-          <article class="placement-card" data-order="{{ item.order }}">
-            <div class="placement-meta">
-              {% if item.outlet_logo and item.outlet_logo != "" %}
-                {% assign clean_logo = item.outlet_logo | remove_first: "/public" %}
-                <img
-                  src="{{ clean_logo | relative_url }}"
-                  alt="{{ item.outlet | default: 'Outlet' }} logo"
-                  class="placement-logo"
-                  loading="lazy"
-                >
-              {% endif %}
-              {% if item.outlet %}
-                <span class="placement-outlet">{{ item.outlet }}</span>
-              {% endif %}
-              {% if item.category %}
-                <span class="placement-category">{{ item.category }}</span>
-              {% endif %}
-              {% if item.paywall %}
-                <span class="placement-badge placement-badge--paywall">Subscription required</span>
-              {% endif %}
-            </div>
-
-            {% if item.headline %}
-              <h2 class="placement-headline">
-                {% if item.url %}
-                  <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.headline }}</a>
-                {% else %}
-                  {{ item.headline }}
+        <div class="placements-grid">
+          {% for item in visible_items %}
+            <article class="placement-card" data-order="{{ item.order }}">
+              <div class="placement-header">
+                {% if item.outlet_logo and item.outlet_logo != "" %}
+                  {% assign clean_logo = item.outlet_logo | remove_first: "/public" %}
+                  <div class="placement-logo-box">
+                    <img
+                      src="{{ clean_logo | relative_url }}"
+                      alt="{{ item.outlet | default: 'Outlet' }} logo"
+                      class="placement-logo"
+                      loading="lazy"
+                    >
+                  </div>
                 {% endif %}
-              </h2>
-            {% endif %}
 
-            {% if item.story %}
-              <p class="placement-story">{{ item.story }}</p>
-            {% endif %}
+                <div class="placement-meta">
+                  {% if item.outlet %}
+                    <span class="placement-outlet">{{ item.outlet }}</span>
+                  {% endif %}
+                  <div class="placement-tags">
+                    {% if item.category %}
+                      <span class="placement-category">{{ item.category }}</span>
+                    {% endif %}
+                    {% if item.paywall %}
+                      <span class="placement-badge placement-badge--paywall">Subscription required</span>
+                    {% endif %}
+                  </div>
+                </div>
+              </div>
 
-            {% if item.ai_takeaway %}
-              <p class="placement-takeaway"><strong>Key Takeaway:</strong> {{ item.ai_takeaway }}</p>
-            {% endif %}
+              {% if item.headline %}
+                <h2 class="placement-headline">
+                  {% if item.url %}
+                    <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.headline }}</a>
+                  {% else %}
+                    {{ item.headline }}
+                  {% endif %}
+                </h2>
+              {% endif %}
 
-            {% if item.url %}
-              <a class="placement-link" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">Read article</a>
-            {% endif %}
-          </article>
-        {% endfor %}
+              {% if item.story %}
+                <p class="placement-story">{{ item.story }}</p>
+              {% endif %}
+
+              {% if item.ai_takeaway %}
+                <p class="placement-takeaway"><strong>Key Takeaway:</strong> {{ item.ai_takeaway }}</p>
+              {% endif %}
+
+              {% if item.url %}
+                <a class="placement-link" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">Read article</a>
+              {% endif %}
+            </article>
+          {% endfor %}
+        </div>
       </div>
     </section>
   </main>
