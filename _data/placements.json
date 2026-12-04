@@ -16,7 +16,6 @@
     {
       "visible": true,
       "order": 2,
-      "category": "Publications",
       "outlet": "LAist",
       "outlet_logo": "/images/LAist_logo.png",
       "headline": "As California's post production tax credit is celebrated, a federal credit could be a game changer",
@@ -28,7 +27,6 @@
     {
       "visible": true,
       "order": 1,
-      "category": "Publications",
       "outlet": "Associated Press",
       "outlet_logo": "/images/500px-Associated_Press_logo_2012.svg.png",
       "headline": "College sports kicks off its season under the long shadow of court fights over eligibility",
@@ -40,7 +38,6 @@
     {
       "visible": true,
       "order": 4,
-      "category": "Publications",
       "outlet": "The Athletic",
       "outlet_logo": "/images/The_Athletic_app_icon.png",
       "headline": "49ers owner Jed York arrested",
@@ -52,7 +49,6 @@
     {
       "visible": true,
       "order": 5,
-      "category": "Publications",
       "outlet": "The Guardian",
       "outlet_logo": "/images/the-guardian.svg",
       "headline": "Alex Murdaugh retrial ruling offers twist in tangled tale of murder in US south",
