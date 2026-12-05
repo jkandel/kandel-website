@@ -24,6 +24,16 @@
     },
     {
       "visible": true,
+      "outlet": "Miami Herald",
+      "outlet_logo": "/images/miami herald log.png",
+      "headline": "Miami had a language law before English-only driving tests. See what happened",
+      "story": "Placed a transportation attorney in a Miami Herald report connecting Florida's English-only driver's license testing rule and broader language debates back to Miami-Dade's 1980s English-only ordinance and its 1993 repeal, with legal analysis on highway safety, unlicensed driving risks, and federal voting-rights protections.",
+      "ai_takeaway": "Showcases placement in a major metro daily newspaper providing legal context on statutory collisions, potential safety and insurance impacts, and historical precedent.",
+      "url": "ade/article314693542.html](https://www.miamiherald.com/news/local/community/miami-dade/article314693542.html",
+      "paywall": true
+    },
+    {
+      "visible": true,
       "outlet": "The Guardian",
       "outlet_logo": "/images/the-guardian.svg",
       "headline": "Alex Murdaugh retrial ruling offers twist in tangled tale of murder in US south",
