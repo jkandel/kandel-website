@@ -204,7 +204,7 @@ title: "Media Placements & Newsroom Stories | Kandel Strategies"
     {% assign raw_items = placements_data.items | default: placements_data %}
     {% assign empty_array = "" | split: "" %}
     {% if raw_items %}
-      {% assign visible_items = raw_items | where: "visible", true | sort: "order" %}
+      {% assign visible_items = raw_items | where: "visible", true %}
     {% else %}
       {% assign visible_items = empty_array %}
     {% endif %}
