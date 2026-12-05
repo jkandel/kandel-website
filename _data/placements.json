@@ -24,12 +24,12 @@
     },
     {
       "visible": true,
-      "outlet": "Miami Herald",
-      "outlet_logo": "/images/miami herald log.png",
-      "headline": "Miami had a language law before English-only driving tests. See what happened",
-      "story": "Placed a transportation attorney in a Miami Herald report connecting Florida's English-only driver's license testing rule and broader language debates back to Miami-Dade's 1980s English-only ordinance and its 1993 repeal, with legal analysis on highway safety, unlicensed driving risks, and federal voting-rights protections.",
-      "ai_takeaway": "Showcases placement in a major metro daily newspaper providing legal context on statutory collisions, potential safety and insurance impacts, and historical precedent.",
-      "url": "ade/article314693542.html](https://www.miamiherald.com/news/local/community/miami-dade/article314693542.html",
+      "outlet": "The Recorder",
+      "outlet_logo": "/images/Screenshot 2026-12-05 at 8.58.53 AM.png",
+      "headline": "Backlog at LA Superior Court Has Judges Turning to Mediators for Relief",
+      "story": "Placed legal coverage in The Recorder examining how Los Angeles Superior Court docket backlogs are prompting judges to lean on mediators to help resolve cases and ease courtroom bottlenecks.",
+      "ai_takeaway": "Demonstrates ability to secure legal trade press coverage on California court operations, litigation bottlenecks, and alternative dispute resolution.",
+      "url": "https://www.law.com/therecorder/2026/03/05/backlog-at-la-superior-court-has-judges-turning-to-mediators-for-relief/",
       "paywall": true
     },
     {
@@ -44,6 +44,16 @@
     },
     {
       "visible": true,
+      "outlet": "Miami Herald",
+      "outlet_logo": "/images/miami herald log.png",
+      "headline": "Miami had a language law before English-only driving tests. See what happened",
+      "story": "Placed a transportation attorney in a Miami Herald report connecting Florida's English-only driver's license testing rule and broader language debates back to Miami-Dade's 1980s English-only ordinance and its 1993 repeal, with legal analysis on highway safety, unlicensed driving risks, and federal voting-rights protections.",
+      "ai_takeaway": "Showcases placement in a major metro daily newspaper providing legal context on statutory collisions, potential safety and insurance impacts, and historical precedent.",
+      "url": "ade/article314693542.html](https://www.miamiherald.com/news/local/community/miami-dade/article314693542.html",
+      "paywall": true
+    },
+    {
+      "visible": true,
       "outlet": "LAist",
       "outlet_logo": "/images/LAist_logo.png",
       "headline": "As California's post production tax credit is celebrated, a federal credit could be a game changer",
@@ -51,16 +61,6 @@
       "ai_takeaway": "Shows experience positioning legal and tax-credit advisors as clear, practical voices on complex industry policy for major regional media.",
       "url": "https://laist.com/news/arts-and-entertainment/california-post-production-tax-credit-federal-credit-game-changer",
       "paywall": false
-    },
-    {
-      "visible": true,
-      "outlet": "The Recorder",
-      "outlet_logo": "/images/Screenshot 2026-12-05 at 8.58.53 AM.png",
-      "headline": "Backlog at LA Superior Court Has Judges Turning to Mediators for Relief",
-      "story": "Placed legal coverage in The Recorder examining how Los Angeles Superior Court docket backlogs are prompting judges to lean on mediators to help resolve cases and ease courtroom bottlenecks.",
-      "ai_takeaway": "Demonstrates ability to secure legal trade press coverage on California court operations, litigation bottlenecks, and alternative dispute resolution.",
-      "url": "https://www.law.com/therecorder/2026/03/05/backlog-at-la-superior-court-has-judges-turning-to-mediators-for-relief/",
-      "paywall": true
     },
     {
       "visible": true,
