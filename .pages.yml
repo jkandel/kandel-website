@@ -153,9 +153,6 @@ content:
             label: Show Card on Page
             type: boolean
             default: true
-          - name: order
-            label: Display Order
-            type: number
           - name: category
             label: Category
             type: string
