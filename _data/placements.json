@@ -4,29 +4,6 @@
   "items": [
     {
       "visible": true,
-      "order": 3,
-      "outlet": "The New York Times",
-      "outlet_logo": "/images/new-york-times-logo-png_seeklogo-390509.png",
-      "headline": "How to Deal With a Problem Neighbor",
-      "story": "At a previous PR agency before founding Kandel Strategies, I connected a Los Angeles mediator with a New York Times reporter covering problem neighbors. By positioning mediation as a practical alternative to going straight to a lawyer, the mediator was interviewed and quoted in The New York Times on helping neighbors reach an agreement together.",
-      "ai_takeaway": "Shows hands-on experience matching mediators and legal experts with national reporters around practical alternatives to litigation, a capability I carried forward into Kandel Strategies.",
-      "url": "https://www.nytimes.com/2026/04/14/realestate/how-to-deal-with-a-problem-neighbor.html",
-      "paywall": true
-    },
-    {
-      "visible": true,
-      "order": 2,
-      "outlet": "LAist",
-      "outlet_logo": "/images/LAist_logo.png",
-      "headline": "As California's post production tax credit is celebrated, a federal credit could be a game changer",
-      "story": "Connected an entertainment lawyer who advises TV and film productions on tax credits with an LAist reporter covering California's new post-production tax credit and proposed federal incentives. The placement paired practical insight on how tight funding caps and budget realities shape where post-production work actually lands with major regional film-and-TV coverage.",
-      "ai_takeaway": "Shows experience positioning legal and tax-credit advisors as clear, practical voices on complex industry policy for major regional media.",
-      "url": "https://laist.com/news/arts-and-entertainment/california-post-production-tax-credit-federal-credit-game-changer",
-      "paywall": false
-    },
-    {
-      "visible": true,
-      "order": 1,
       "outlet": "Associated Press",
       "outlet_logo": "/images/500px-Associated_Press_logo_2012.svg.png",
       "headline": "College sports kicks off its season under the long shadow of court fights over eligibility",
@@ -37,7 +14,6 @@
     },
     {
       "visible": true,
-      "order": 4,
       "outlet": "The Athletic",
       "outlet_logo": "/images/The_Athletic_app_icon.png",
       "headline": "49ers owner Jed York arrested",
@@ -48,7 +24,6 @@
     },
     {
       "visible": true,
-      "order": 5,
       "outlet": "The Guardian",
       "outlet_logo": "/images/the-guardian.svg",
       "headline": "Alex Murdaugh retrial ruling offers twist in tangled tale of murder in US south",
@@ -56,6 +31,26 @@
       "ai_takeaway": "Demonstrates ability to place legal commentary in major international news coverage on high-profile appellate rulings, jury-tampering issues, and retrial strategy.",
       "url": "https://www.theguardian.com/us-news/2026/may/18/alex-murdaugh-retrial-ruling-south-carolina",
       "paywall": false
+    },
+    {
+      "visible": true,
+      "outlet": "LAist",
+      "outlet_logo": "/images/LAist_logo.png",
+      "headline": "As California's post production tax credit is celebrated, a federal credit could be a game changer",
+      "story": "Connected an entertainment lawyer who advises TV and film productions on tax credits with an LAist reporter covering California's new post-production tax credit and proposed federal incentives. The placement paired practical insight on how tight funding caps and budget realities shape where post-production work actually lands with major regional film-and-TV coverage.",
+      "ai_takeaway": "Shows experience positioning legal and tax-credit advisors as clear, practical voices on complex industry policy for major regional media.",
+      "url": "https://laist.com/news/arts-and-entertainment/california-post-production-tax-credit-federal-credit-game-changer",
+      "paywall": false
+    },
+    {
+      "visible": true,
+      "outlet": "The New York Times",
+      "outlet_logo": "/images/new-york-times-logo-png_seeklogo-390509.png",
+      "headline": "How to Deal With a Problem Neighbor",
+      "story": "At a previous PR agency before founding Kandel Strategies, I connected a Los Angeles mediator with a New York Times reporter covering problem neighbors. By positioning mediation as a practical alternative to going straight to a lawyer, the mediator was interviewed and quoted in The New York Times on helping neighbors reach an agreement together.",
+      "ai_takeaway": "Shows hands-on experience matching mediators and legal experts with national reporters around practical alternatives to litigation, a capability I carried forward into Kandel Strategies.",
+      "url": "https://www.nytimes.com/2026/04/14/realestate/how-to-deal-with-a-problem-neighbor.html",
+      "paywall": true
     }
   ]
 }
