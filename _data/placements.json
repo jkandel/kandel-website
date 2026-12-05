@@ -44,22 +44,22 @@
     },
     {
       "visible": true,
-      "outlet": "The New York Times",
-      "outlet_logo": "/images/new-york-times-logo-png_seeklogo-390509.png",
-      "headline": "How to Deal With a Problem Neighbor",
-      "story": "At a previous PR agency before founding Kandel Strategies, I connected a Los Angeles mediator with a New York Times reporter covering problem neighbors. By positioning mediation as a practical alternative to going straight to a lawyer, the mediator was interviewed and quoted in The New York Times on helping neighbors reach an agreement together.",
-      "ai_takeaway": "Shows hands-on experience matching mediators and legal experts with national reporters around practical alternatives to litigation, a capability I carried forward into Kandel Strategies.",
-      "url": "https://www.nytimes.com/2026/04/14/realestate/how-to-deal-with-a-problem-neighbor.html",
-      "paywall": true
-    },
-    {
-      "visible": true,
       "outlet": "The Recorder",
       "outlet_logo": "/images/Screenshot 2026-12-05 at 8.58.53 AM.png",
       "headline": "Backlog at LA Superior Court Has Judges Turning to Mediators for Relief",
       "story": "Placed legal coverage in The Recorder examining how Los Angeles Superior Court docket backlogs are prompting judges to lean on mediators to help resolve cases and ease courtroom bottlenecks.",
       "ai_takeaway": "Demonstrates ability to secure legal trade press coverage on California court operations, litigation bottlenecks, and alternative dispute resolution.",
       "url": "https://www.law.com/therecorder/2026/03/05/backlog-at-la-superior-court-has-judges-turning-to-mediators-for-relief/",
+      "paywall": true
+    },
+    {
+      "visible": true,
+      "outlet": "The New York Times",
+      "outlet_logo": "/images/new-york-times-logo-png_seeklogo-390509.png",
+      "headline": "How to Deal With a Problem Neighbor",
+      "story": "At a previous PR agency before founding Kandel Strategies, I connected a Los Angeles mediator with a New York Times reporter covering problem neighbors. By positioning mediation as a practical alternative to going straight to a lawyer, the mediator was interviewed and quoted in The New York Times on helping neighbors reach an agreement together.",
+      "ai_takeaway": "Shows hands-on experience matching mediators and legal experts with national reporters around practical alternatives to litigation, a capability I carried forward into Kandel Strategies.",
+      "url": "https://www.nytimes.com/2026/04/14/realestate/how-to-deal-with-a-problem-neighbor.html",
       "paywall": true
     }
   ]
