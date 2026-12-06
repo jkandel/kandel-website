@@ -54,16 +54,6 @@
     },
     {
       "visible": true,
-      "outlet": "The Guardian",
-      "outlet_logo": "/images/the-guardian.svg",
-      "headline": "US airlines cancel flights after aviation agency directive to cut air traffic",
-      "story": "Featured in The Guardian coverage of FAA flight reductions across 40 major U.S. airports during the 2025 federal government shutdown, highlighting how air traffic controller staffing strain, travel disruptions, and related federal slowdowns affect aviation operations and legal/investigative processes.",
-      "ai_takeaway": "Demonstrates high-visibility international and national news placement connecting real-time operational disruptions to broader regulatory, safety, and legal consequences.",
-      "url": "https://www.theguardian.com/world/2025/nov/06/us-40-airports-traffic-reduced",
-      "paywall": false
-    },
-    {
-      "visible": true,
       "outlet": "Miami Herald",
       "outlet_logo": "/images/miami herald log.png",
       "headline": "Miami had a language law before English-only driving tests. See what happened",
@@ -71,6 +61,16 @@
       "ai_takeaway": "Showcases placement in a major metro daily newspaper providing legal context on statutory collisions, potential safety and insurance impacts, and historical precedent.",
       "url": "ade/article314693542.html](https://www.miamiherald.com/news/local/community/miami-dade/article314693542.html",
       "paywall": true
+    },
+    {
+      "visible": true,
+      "outlet": "The Guardian",
+      "outlet_logo": "/images/the-guardian.svg",
+      "headline": "US airlines cancel flights after aviation agency directive to cut air traffic",
+      "story": "Featured in The Guardian coverage of FAA flight reductions across 40 major U.S. airports during the 2025 federal government shutdown, highlighting how air traffic controller staffing strain, travel disruptions, and related federal slowdowns affect aviation operations and legal/investigative processes.",
+      "ai_takeaway": "Demonstrates high-visibility international and national news placement connecting real-time operational disruptions to broader regulatory, safety, and legal consequences.",
+      "url": "https://www.theguardian.com/world/2025/nov/06/us-40-airports-traffic-reduced",
+      "paywall": false
     },
     {
       "visible": true,
