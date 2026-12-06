@@ -55,10 +55,10 @@ content:
             label: Title
             type: string
           - name: description
-            label: Description
+            name: description
             type: text
       - label: About Header
-        name: about_header
+        label: About Header
         type: string
       - label: About Text
         name: about_text
@@ -175,6 +175,6 @@ content:
             label: Article Link
             type: string
           - name: paywall
-            label: Paywall
+            label: Subscription required
             type: boolean
             default: false
