@@ -111,6 +111,15 @@
       "ai_takeaway": "Shows hands-on experience matching mediators and legal experts with national reporters around practical alternatives to litigation, a capability I carried forward into Kandel Strategies.",
       "url": "https://www.nytimes.com/2026/04/14/realestate/how-to-deal-with-a-problem-neighbor.html",
       "paywall": true
+    },
+    {
+      "visible": true,
+      "outlet": "CBS12 West Palm Beach",
+      "headline": "Florida proposal would let police stop drivers for holding phones or tablets",
+      "story": "Placed a Florida transportation attorney in CBS12 coverage of a Florida legislative proposal to ban holding phones or tablets behind the wheel and expand distracted-driving enforcement, connecting proposed traffic-stop rules to road safety and legal liability.",
+      "ai_takeaway": "Demonstrates local news placement connecting proposed distracted-driving legislation to practical enforcement, driver risk, and highway safety.",
+      "url": "https://cbs12.com/news/local/florida-proposal-would-let-police-stop-drivers-for-holding-phones-or-tablets",
+      "paywall": false
     }
   ]
 }
