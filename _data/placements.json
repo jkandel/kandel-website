@@ -81,6 +81,16 @@
       "ai_takeaway": "Shows hands-on experience matching mediators and legal experts with national reporters around practical alternatives to litigation, a capability I carried forward into Kandel Strategies.",
       "url": "https://www.nytimes.com/2026/04/14/realestate/how-to-deal-with-a-problem-neighbor.html",
       "paywall": true
+    },
+    {
+      "visible": true,
+      "outlet": "Bloomberg Law",
+      "outlet_logo": "/images/bloomberg logo.jpeg",
+      "headline": "College Sports Bills' Chances in Congress Dwindle After Midterms",
+      "story": "Informed Bloomberg Law/Bloomberg Government reporting on how post-midterm dynamics affect federal college sports legislation, helping shape legal and legislative context behind the scenes even without a direct quote.",
+      "ai_takeaway": "Shows how behind-the-scenes legal briefings and background insight can inform major trade and policy reporting and build reporter trust over time.",
+      "url": "https://news.bloomberglaw.com/bloomberg-government-news/college-sports-bills-chances-in-congress-dwindle-after-midterms",
+      "paywall": true
     }
   ]
 }
