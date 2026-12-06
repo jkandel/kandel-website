@@ -8,40 +8,40 @@ content:
     type: file
     path: content/site.json
     fields:
-      - label: Logo Image URL
-        name: logo_url
+      - name: logo_url
+        label: Logo Image URL
         type: string
-      - label: Headshot Image URL
-        name: headshot_url
+      - name: headshot_url
+        label: Headshot Image URL
         type: string
-      - label: Lead Image URL
-        name: lead_image_url
+      - name: lead_image_url
+        label: Lead Image URL
         type: string
-      - label: Hero Title
-        name: hero_title
+      - name: hero_title
+        label: Hero Title
         type: string
-      - label: Hero Body
-        name: hero_body
+      - name: hero_body
+        label: Hero Body
         type: text
-      - label: Philosophy Header
-        name: philosophy_header
+      - name: philosophy_header
+        label: Philosophy Header
         type: text
-      - label: Philosophy Quote
-        name: philosophy_quote
+      - name: philosophy_quote
+        label: Philosophy Quote
         type: text
-      - label: Services Header
-        name: services_header
+      - name: services_header
+        label: Services Header
         type: string
-      - label: Services
-        name: services
+      - name: services
+        label: Services
         type: object
         list: true
         fields:
-          - label: Service Title
-            name: title
+          - name: title
+            label: Service Title
             type: string
-          - label: Service Description
-            name: description
+          - name: description
+            label: Service Description
             type: text
       - name: how_it_works_header
         label: How It Works Header
@@ -55,30 +55,30 @@ content:
             label: Title
             type: string
           - name: description
-            name: description
+            label: Description
             type: text
-      - label: About Header
+      - name: about_header
         label: About Header
         type: string
-      - label: About Text
-        name: about_text
+      - name: about_text
+        label: About Text
         type: text
-      - label: FAQs
-        name: faqs
+      - name: faqs
+        label: FAQs
         type: object
         list: true
         fields:
-          - label: Question
-            name: question
+          - name: question
+            label: Question
             type: string
-          - label: Answer
-            name: answer
+          - name: answer
+            label: Answer
             type: text
+
   - name: insights
     label: Insights
     type: collection
     path: _posts
-    format: yaml-frontmatter
     fields:
       - name: title
         label: Title
@@ -102,6 +102,7 @@ content:
       - name: body
         label: Main Text
         type: rich-text
+
   - name: experience
     label: Experience Page
     type: file
@@ -133,6 +134,7 @@ content:
           - name: description
             label: Description
             type: text
+
   - name: placements
     label: Placements
     type: file
