@@ -44,6 +44,16 @@
     },
     {
       "visible": true,
+      "outlet": "USA Today",
+      "outlet_logo": "/images/usa today logo.png",
+      "headline": "Why 'overlooked' clues from Tiger Woods crash in 2021 matter now",
+      "story": "Helped place a personal injury lawyer on the record in a USA TODAY Sports report examining how overlooked clues from Tiger Woods' 2021 crash compare to his March 2026 Florida DUI arrest, offering transportation injury legal analysis on how unaddressed impairment or lack of accountability can affect future driving behavior and public safety.",
+      "ai_takeaway": "Demonstrates high-visibility national sports and legal placement connecting crash investigation gaps and deterrence principles to repeat-incident risks and public safety.",
+      "url": "https://www.usatoday.com/story/sports/golf/2026/04/03/tiger-woods-dui-2021-crash-los-angeles-sheriff/89443199007/",
+      "paywall": true
+    },
+    {
+      "visible": true,
       "outlet": "The Guardian",
       "outlet_logo": "/images/the-guardian.svg",
       "headline": "Alex Murdaugh retrial ruling offers twist in tangled tale of murder in US south",
