@@ -24,6 +24,105 @@ layout: null
     ]
   }
   </script>
+  <style>
+    .home-placements-teaser {
+      padding: 2.5rem 0 1.5rem;
+    }
+
+    .home-placements-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.75rem 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .home-placements-intro {
+      color: var(--text-muted);
+      margin: 0 0 1.5rem;
+      max-width: 720px;
+      line-height: 1.65;
+    }
+
+    .home-placements-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .home-placement-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .home-placement-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .home-placement-outlet {
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--accent-text);
+    }
+
+    .home-placement-headline {
+      font-family: 'Newsreader', serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      line-height: 1.35;
+      margin: 0;
+      color: var(--text-main);
+    }
+
+    .home-placement-headline a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .home-placement-headline a:hover {
+      color: var(--accent-text);
+      text-decoration: underline;
+    }
+
+    .home-placement-actions {
+      margin-top: auto;
+      padding-top: 0.25rem;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      font-size: 0.9rem;
+    }
+
+    .home-placement-link {
+      font-weight: 600;
+    }
+
+    .home-placement-paywall {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      background-color: var(--bg);
+    }
+
+    .home-placements-all {
+      font-weight: 600;
+      font-size: 0.95rem;
+      white-space: nowrap;
+    }
+  </style>
 </head>
   <body>
 
@@ -45,6 +144,58 @@ layout: null
 
 </div>
   </section>
+
+  {% assign placements_data = site.data.placements | default: site.placements %}
+  {% assign raw_placements = placements_data.items | default: placements_data %}
+  {% assign empty_list = "" | split: "" %}
+  {% if raw_placements %}
+    {% assign visible_placements = raw_placements | where: "visible", true %}
+    {% assign featured_placements = visible_placements | where: "featured", true %}
+  {% else %}
+    {% assign featured_placements = empty_list %}
+  {% endif %}
+
+  {% if featured_placements.size > 0 %}
+    <section id="section-featured-placements" class="home-placements-teaser">
+      <div class="container">
+        <div class="home-placements-header">
+          <h2 class="section-title" style="margin: 0;">{{ placements_data.home_teaser_title | default: "Recent & Notable Placements" }}</h2>
+          <a class="home-placements-all" href="{{ '/placements.html' | relative_url }}">View all placements</a>
+        </div>
+        {% if placements_data.home_teaser_intro and placements_data.home_teaser_intro != "" %}
+          <p class="home-placements-intro">{{ placements_data.home_teaser_intro }}</p>
+        {% endif %}
+        <div class="home-placements-grid">
+          {% for item in featured_placements limit:3 %}
+            <article class="home-placement-card">
+              {% if item.outlet %}
+                <span class="home-placement-outlet">{{ item.outlet }}</span>
+              {% endif %}
+              {% if item.headline %}
+                <h3 class="home-placement-headline">
+                  {% if item.url %}
+                    <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.headline }}</a>
+                  {% else %}
+                    {{ item.headline }}
+                  {% endif %}
+                </h3>
+              {% endif %}
+              {% if item.url or item.paywall %}
+                <div class="home-placement-actions">
+                  {% if item.url %}
+                    <a class="home-placement-link" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">Read article</a>
+                  {% endif %}
+                  {% if item.paywall %}
+                    <span class="home-placement-paywall">Subscription required</span>
+                  {% endif %}
+                </div>
+              {% endif %}
+            </article>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+  {% endif %}
 
   <main class="container" id="main-content">
     <section id="section-philosophy">
