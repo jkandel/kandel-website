@@ -4,6 +4,16 @@
   "items": [
     {
       "visible": true,
+      "outlet": "The Athletic",
+      "outlet_logo": "/images/The_Athletic_app_icon.png",
+      "headline": "Emmanuel Clase and Luis Ortiz federal convictions: What's next?",
+      "story": "Positioned legal and sports-compliance perspective for The Athletic following the Brooklyn federal jury verdicts convicting Cleveland Guardians pitcher Emmanuel Clase on pitch-rigging and conspiracy charges and teammate Luis Ortiz on money laundering conspiracy.",
+      "ai_takeaway": "Demonstrates rapid-turnaround media placement translating a landmark federal sports-betting verdict into clear legal, contract, and league-integrity stakes for national sports readers.",
+      "url": "https://www.nytimes.com/athletic/7846604/2026/12/08/emmanuel-clase-luis-ortiz-federal-convictions-whats-next/",
+      "paywall": true
+    },
+    {
+      "visible": true,
       "outlet": "Associated Press",
       "outlet_logo": "/images/500px-Associated_Press_logo_2012.svg.png",
       "headline": "College sports kicks off its season under the long shadow of court fights over eligibility",
