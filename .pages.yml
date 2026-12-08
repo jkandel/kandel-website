@@ -155,6 +155,10 @@ content:
             label: Show Card on Page
             type: boolean
             default: true
+          - name: featured
+            label: Featured on Homepage
+            type: boolean
+            default: false
           - name: category
             label: Category
             type: string
