@@ -4,6 +4,7 @@
   "items": [
     {
       "visible": true,
+      "featured": true,
       "outlet": "The Athletic",
       "outlet_logo": "/images/The_Athletic_app_icon.png",
       "headline": "Emmanuel Clase and Luis Ortiz federal convictions: What's next?",
@@ -14,6 +15,7 @@
     },
     {
       "visible": true,
+      "featured": true,
       "outlet": "Associated Press",
       "outlet_logo": "/images/500px-Associated_Press_logo_2012.svg.png",
       "headline": "College sports kicks off its season under the long shadow of court fights over eligibility",
@@ -24,6 +26,7 @@
     },
     {
       "visible": true,
+      "featured": false,
       "outlet": "The Athletic",
       "outlet_logo": "/images/The_Athletic_app_icon.png",
       "headline": "49ers owner Jed York arrested",
@@ -34,6 +37,7 @@
     },
     {
       "visible": true,
+      "featured": true,
       "outlet": "The Recorder",
       "outlet_logo": "/images/Screenshot 2026-12-05 at 8.58.53 AM.png",
       "headline": "Backlog at LA Superior Court Has Judges Turning to Mediators for Relief",
@@ -44,6 +48,7 @@
     },
     {
       "visible": true,
+      "featured": false,
       "outlet": "Bloomberg Law",
       "outlet_logo": "/images/bloomberg logo.jpeg",
       "headline": "College Sports Bills' Chances in Congress Dwindle After Midterms",
@@ -54,6 +59,7 @@
     },
     {
       "visible": true,
+      "featured": false,
       "outlet": "USA Today",
       "outlet_logo": "/images/usa today logo.png",
       "headline": "Why 'overlooked' clues from Tiger Woods crash in 2021 matter now",
@@ -64,6 +70,7 @@
     },
     {
       "visible": true,
+      "featured": false,
       "outlet": "The Guardian",
       "outlet_logo": "/images/the-guardian.svg",
       "headline": "Alex Murdaugh retrial ruling offers twist in tangled tale of murder in US south",
@@ -74,6 +81,7 @@
     },
     {
       "visible": true,
+      "featured": false,
       "outlet": "Miami Herald",
       "outlet_logo": "/images/miami herald log.png",
       "headline": "Miami had a language law before English-only driving tests. See what happened",
@@ -84,6 +92,7 @@
     },
     {
       "visible": true,
+      "featured": false,
       "outlet": "The Guardian",
       "outlet_logo": "/images/the-guardian.svg",
       "headline": "US airlines cancel flights after aviation agency directive to cut air traffic",
@@ -94,6 +103,7 @@
     },
     {
       "visible": true,
+      "featured": false,
       "outlet": "LAist",
       "outlet_logo": "/images/LAist_logo.png",
       "headline": "As California's post production tax credit is celebrated, a federal credit could be a game changer",
@@ -104,6 +114,7 @@
     },
     {
       "visible": true,
+      "featured": false,
       "outlet": "The Epoch Times",
       "outlet_logo": "/images/epoch times logo.png",
       "headline": "How a Multilevel Fraud Scheme Put Drunk, Drugged Truckers Back on the Road",
@@ -114,6 +125,7 @@
     },
     {
       "visible": true,
+      "featured": false,
       "outlet": "The New York Times",
       "outlet_logo": "/images/new-york-times-logo-png_seeklogo-390509.png",
       "headline": "How to Deal With a Problem Neighbor",
@@ -124,6 +136,7 @@
     },
     {
       "visible": true,
+      "featured": false,
       "outlet": "CBS12 West Palm Beach",
       "outlet_logo": "/images/cbs12 logo.jpeg",
       "headline": "Florida proposal would let police stop drivers for holding phones or tablets",
