@@ -67,6 +67,35 @@ layout: null
       transform: translateY(-2px);
     }
 
+    .home-placement-outlet-row {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .home-placement-logo-box {
+      box-sizing: border-box;
+      width: 28px;
+      height: 28px;
+      padding: 3px;
+      background-color: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .home-placement-logo {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
     .home-placement-outlet {
       font-size: 0.85rem;
       font-weight: 600;
@@ -167,9 +196,24 @@ layout: null
         {% endif %}
         <div class="home-placements-grid">
           {% for item in featured_placements limit:3 %}
+            {% assign clean_logo = item.outlet_logo | remove_first: "/public" %}
             <article class="home-placement-card">
-              {% if item.outlet %}
-                <span class="home-placement-outlet">{{ item.outlet }}</span>
+              {% if item.outlet or item.outlet_logo %}
+                <div class="home-placement-outlet-row">
+                  {% if item.outlet_logo and item.outlet_logo != "" %}
+                    <div class="home-placement-logo-box">
+                      <img
+                        src="{{ clean_logo | relative_url }}"
+                        alt="{{ item.outlet | default: 'Outlet' }} logo"
+                        class="home-placement-logo"
+                        loading="lazy"
+                      >
+                    </div>
+                  {% endif %}
+                  {% if item.outlet %}
+                    <span class="home-placement-outlet">{{ item.outlet }}</span>
+                  {% endif %}
+                </div>
               {% endif %}
               {% if item.headline %}
                 <h3 class="home-placement-headline">
