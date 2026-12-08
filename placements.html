@@ -178,8 +178,15 @@ title: "Media Placements & Newsroom Stories | Kandel Strategies"
       margin: 0;
     }
 
-    .placement-link {
+    .placement-actions {
       margin-top: auto;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .placement-link {
       font-weight: 600;
       font-size: 0.95rem;
       display: inline-block;
@@ -241,14 +248,11 @@ title: "Media Placements & Newsroom Stories | Kandel Strategies"
                   {% if item.outlet %}
                     <span class="placement-outlet">{{ item.outlet }}</span>
                   {% endif %}
-                  <div class="placement-tags">
-                    {% if item.category %}
+                  {% if item.category %}
+                    <div class="placement-tags">
                       <span class="placement-category">{{ item.category }}</span>
-                    {% endif %}
-                    {% if item.paywall %}
-                      <span class="placement-badge placement-badge--paywall">Subscription required</span>
-                    {% endif %}
-                  </div>
+                    </div>
+                  {% endif %}
                 </div>
               </div>
 
@@ -270,8 +274,15 @@ title: "Media Placements & Newsroom Stories | Kandel Strategies"
                 <p class="placement-takeaway"><strong>Key Takeaway:</strong> {{ item.ai_takeaway }}</p>
               {% endif %}
 
-              {% if item.url %}
-                <a class="placement-link" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">Read article</a>
+              {% if item.url or item.paywall %}
+                <div class="placement-actions">
+                  {% if item.url %}
+                    <a class="placement-link" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">Read article</a>
+                  {% endif %}
+                  {% if item.paywall %}
+                    <span class="placement-badge placement-badge--paywall">Subscription required</span>
+                  {% endif %}
+                </div>
               {% endif %}
             </article>
           {% endfor %}
