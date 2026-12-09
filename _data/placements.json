@@ -4,7 +4,7 @@
   "items": [
     {
       "visible": true,
-      "featured": true,
+      "featured": false,
       "outlet": "The Athletic",
       "outlet_logo": "/images/The_Athletic_app_icon.png",
       "headline": "Emmanuel Clase and Luis Ortiz federal convictions: What's next?",
@@ -103,7 +103,7 @@
     },
     {
       "visible": true,
-      "featured": true,
+      "featured": false,
       "outlet": "LAist",
       "outlet_logo": "/images/LAist_logo.png",
       "headline": "As California's post production tax credit is celebrated, a federal credit could be a game changer",
@@ -114,7 +114,7 @@
     },
     {
       "visible": true,
-      "featured": true,
+      "featured": false,
       "outlet": "The Epoch Times",
       "outlet_logo": "/images/epoch times logo.png",
       "headline": "How a Multilevel Fraud Scheme Put Drunk, Drugged Truckers Back on the Road",
