@@ -29,6 +29,9 @@ content:
       - name: philosophy_quote
         label: Philosophy Quote
         type: text
+      - name: placements_header
+        label: Placements Header
+        type: string
       - name: services_header
         label: Services Header
         type: string
