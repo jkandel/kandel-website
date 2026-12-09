@@ -301,6 +301,28 @@ layout: null
         if (placementsHeader && data.placements_header) {
           placementsHeader.textContent = data.placements_header;
         }
+        const logoStrip = document.querySelector('#section-featured-placements .home-placements-logo-strip');
+        if (logoStrip && Array.isArray(data.featured_outlet_logos) && data.featured_outlet_logos.length > 0) {
+          logoStrip.innerHTML = data.featured_outlet_logos.slice(0, 6).map(item => {
+            const cleanLogo = (item.outlet_logo || '').replace(/^\/public/, '');
+            const outletName = item.outlet || 'Featured outlet';
+            if (cleanLogo) {
+              return `
+                <div class="home-placement-logo-frame" title="${outletName}">
+                  <img
+                    src="${cleanLogo}"
+                    alt="${outletName} logo"
+                    class="home-placement-logo"
+                    loading="lazy"
+                  >
+                </div>`;
+            }
+            return `
+              <div class="home-placement-logo-frame">
+                <span class="home-placement-outlet-fallback">${outletName}</span>
+              </div>`;
+          }).join('');
+        }
         const servHeader = document.getElementById('services-header');
         if (data.services_header) servHeader.textContent = data.services_header;
         else servHeader.style.display = 'none';
