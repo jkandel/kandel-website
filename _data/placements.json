@@ -48,7 +48,7 @@
     },
     {
       "visible": true,
-      "featured": false,
+      "featured": true,
       "outlet": "Bloomberg Law",
       "outlet_logo": "/images/bloomberg logo.jpeg",
       "headline": "College Sports Bills' Chances in Congress Dwindle After Midterms",
@@ -59,7 +59,7 @@
     },
     {
       "visible": true,
-      "featured": false,
+      "featured": true,
       "outlet": "USA Today",
       "outlet_logo": "/images/usa today logo.png",
       "headline": "Why 'overlooked' clues from Tiger Woods crash in 2021 matter now",
