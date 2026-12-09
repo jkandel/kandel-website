@@ -32,6 +32,17 @@ content:
       - name: placements_header
         label: Placements Header
         type: string
+      - name: featured_outlet_logos
+        label: Featured Outlet Logos (Homepage Order)
+        type: object
+        list: true
+        fields:
+          - name: outlet
+            label: Outlet Name
+            type: string
+          - name: outlet_logo
+            label: Outlet Logo
+            type: image
       - name: services_header
         label: Services Header
         type: string
