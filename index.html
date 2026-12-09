@@ -69,105 +69,48 @@ layout: null
       line-height: 1.6;
     }
 
-    .home-placements-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.25rem;
+    .home-placements-logo-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem 1.25rem;
     }
 
-    .home-placement-card {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 1.25rem 1.5rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.65rem;
+    .home-placement-logo-frame {
+      box-sizing: border-box;
+      height: 54px;
+      min-width: 112px;
+      max-width: 180px;
+      padding: 0.5rem 0.9rem;
+      background-color: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 7px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       transition: border-color 0.2s ease, transform 0.2s ease;
     }
 
-    .home-placement-card:hover {
+    .home-placement-logo-frame:hover {
       border-color: var(--accent);
       transform: translateY(-2px);
     }
 
-    .home-placement-outlet-row {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    .home-placement-logo-box {
-      box-sizing: border-box;
-      width: 28px;
-      height: 28px;
-      padding: 3px;
-      background-color: #f8fafc;
-      border: 1px solid #cbd5e1;
-      border-radius: 5px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
     .home-placement-logo {
-      max-width: 100%;
       max-height: 100%;
+      max-width: 100%;
       width: auto;
       height: auto;
       object-fit: contain;
       display: block;
     }
 
-    .home-placement-outlet {
-      font-size: 0.85rem;
+    .home-placement-outlet-fallback {
+      font-size: 0.95rem;
       font-weight: 600;
-      letter-spacing: 0.02em;
-      color: var(--accent-text);
-    }
-
-    .home-placement-headline {
-      font-family: 'Newsreader', serif;
-      font-size: 1.15rem;
-      font-weight: 600;
-      line-height: 1.35;
-      margin: 0;
+      letter-spacing: 0.01em;
       color: var(--text-main);
-    }
-
-    .home-placement-headline a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .home-placement-headline a:hover {
-      color: var(--accent-text);
-      text-decoration: underline;
-    }
-
-    .home-placement-actions {
-      margin-top: auto;
-      padding-top: 0.2rem;
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      font-size: 0.9rem;
-    }
-
-    .home-placement-link {
-      font-weight: 600;
-    }
-
-    .home-placement-paywall {
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 0.15rem 0.5rem;
-      border-radius: 4px;
-      border: 1px solid var(--border);
-      color: var(--text-main);
-      background-color: var(--bg);
+      white-space: nowrap;
     }
 
     .home-placements-all {
@@ -218,47 +161,23 @@ layout: null
         {% if placements_data.home_teaser_intro and placements_data.home_teaser_intro != "" %}
           <p class="home-placements-intro">{{ placements_data.home_teaser_intro }}</p>
         {% endif %}
-        <div class="home-placements-grid">
-          {% for item in featured_placements limit:3 %}
+        <div class="home-placements-logo-strip">
+          {% for item in featured_placements limit:6 %}
             {% assign clean_logo = item.outlet_logo | remove_first: "/public" %}
-            <article class="home-placement-card">
-              {% if item.outlet or item.outlet_logo %}
-                <div class="home-placement-outlet-row">
-                  {% if item.outlet_logo and item.outlet_logo != "" %}
-                    <div class="home-placement-logo-box">
-                      <img
-                        src="{{ clean_logo | relative_url }}"
-                        alt="{{ item.outlet | default: 'Outlet' }} logo"
-                        class="home-placement-logo"
-                        loading="lazy"
-                      >
-                    </div>
-                  {% endif %}
-                  {% if item.outlet %}
-                    <span class="home-placement-outlet">{{ item.outlet }}</span>
-                  {% endif %}
-                </div>
-              {% endif %}
-              {% if item.headline %}
-                <h3 class="home-placement-headline">
-                  {% if item.url %}
-                    <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.headline }}</a>
-                  {% else %}
-                    {{ item.headline }}
-                  {% endif %}
-                </h3>
-              {% endif %}
-              {% if item.url or item.paywall %}
-                <div class="home-placement-actions">
-                  {% if item.url %}
-                    <a class="home-placement-link" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">Read article</a>
-                  {% endif %}
-                  {% if item.paywall %}
-                    <span class="home-placement-paywall">Subscription required</span>
-                  {% endif %}
-                </div>
-              {% endif %}
-            </article>
+            {% if item.outlet_logo and item.outlet_logo != "" %}
+              <div class="home-placement-logo-frame" title="{{ item.outlet | default: 'Featured outlet' }}">
+                <img
+                  src="{{ clean_logo | relative_url }}"
+                  alt="{{ item.outlet | default: 'Outlet' }} logo"
+                  class="home-placement-logo"
+                  loading="lazy"
+                >
+              </div>
+            {% elsif item.outlet %}
+              <div class="home-placement-logo-frame">
+                <span class="home-placement-outlet-fallback">{{ item.outlet }}</span>
+              </div>
+            {% endif %}
           {% endfor %}
         </div>
       </div>
