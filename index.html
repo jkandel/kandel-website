@@ -165,7 +165,7 @@ layout: null
     <section id="section-featured-placements" class="home-placements-teaser">
       <div class="container">
         <div class="home-placements-header">
-          <h2 class="section-title" style="margin: 0;">{{ placements_data.home_teaser_title | default: "Recent & Notable Placements" }}</h2>
+          <h2 class="section-title" id="placements-header" style="margin: 0;">{{ placements_data.home_teaser_title | default: "Recent & Notable Placements" }}</h2>
           <a class="home-placements-all" href="{{ '/placements.html' | relative_url }}">View all placements</a>
         </div>
         {% if placements_data.home_teaser_intro and placements_data.home_teaser_intro != "" %}
@@ -290,6 +290,10 @@ layout: null
         const philQuote = document.getElementById('philosophy-quote');
         if (data.philosophy_quote) philQuote.textContent = data.philosophy_quote;
         else philQuote.style.display = 'none';
+        const placementsHeader = document.getElementById('placements-header');
+        if (placementsHeader && data.placements_header) {
+          placementsHeader.textContent = data.placements_header;
+        }
         const servHeader = document.getElementById('services-header');
         if (data.services_header) servHeader.textContent = data.services_header;
         else servHeader.style.display = 'none';
