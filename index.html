@@ -70,24 +70,22 @@ layout: null
     }
 
     .home-placements-logo-strip {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 1.25rem 1.5rem;
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 1.25rem;
     }
 
     .home-placement-logo-frame {
       box-sizing: border-box;
-      width: 96px;
-      height: 96px;
-      padding: 0.85rem;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      padding: 0.9rem;
       background-color: #f8fafc;
       border: 1px solid #cbd5e1;
       border-radius: 8px;
-      display: inline-flex;
+      display: flex;
       align-items: center;
       justify-content: center;
-      flex-shrink: 0;
       transition: border-color 0.2s ease, transform 0.2s ease;
     }
 
@@ -106,20 +104,29 @@ layout: null
     }
 
     .home-placement-outlet-fallback {
-      font-size: 0.9rem;
+      font-size: 0.95rem;
       font-weight: 600;
       letter-spacing: 0.01em;
       color: var(--text-main);
       text-align: center;
-      line-height: 1.2;
+      line-height: 1.25;
       word-break: break-word;
     }
 
+    @media (max-width: 900px) {
+      .home-placements-logo-strip {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
     @media (max-width: 600px) {
+      .home-placements-logo-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.9rem;
+      }
+
       .home-placement-logo-frame {
-        width: 84px;
-        height: 84px;
-        padding: 0.7rem;
+        padding: 0.75rem;
       }
     }
 
